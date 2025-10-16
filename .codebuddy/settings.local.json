@@ -1,0 +1,11 @@
+{
+  "cleanupPeriodDays": 30,
+  "env": {},
+  "includeCoAuthoredBy": false,
+  "enabledMcpjsonServers": [
+    "sequential-thinking",
+    "postgres",
+    "context7"
+  ],
+  "disabledMcpjsonServers": []
+}

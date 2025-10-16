@@ -1,0 +1,87 @@
+@import './base.css';
+
+:root {
+  --primary: #3a7bff;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --surface: color-mix(in srgb, var(--color-background) 90%, rgba(39, 51, 89, 0.08) 10%);
+  --surface-strong: color-mix(in srgb, var(--color-background) 85%, rgba(39, 51, 89, 0.12) 15%);
+}
+
+body {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-background) 92%, rgba(58, 123, 255, 0.12) 8%), var(--color-background));
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px;
+  font-weight: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.el-card {
+  box-shadow: 0 20px 45px rgba(24, 36, 64, 0.12);
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--color-border) 85%, transparent);
+}
+
+.el-divider {
+  margin: 16px 0;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: var(--primary);
+  transition: 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: color-mix(in srgb, var(--color-background-mute) 92%, rgba(58, 123, 255, 0.04) 8%);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--primary) 45%, rgba(24, 36, 64, 0.25) 55%);
+  border-radius: 999px;
+}
+
+@media (min-width: 1440px) {
+  #app {
+    max-width: 1400px;
+    padding: 40px 48px 48px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: radial-gradient(circle at top, rgba(58, 123, 255, 0.25), transparent 55%),
+      radial-gradient(circle at 20% 60%, rgba(34, 197, 94, 0.12), transparent 60%),
+      var(--color-background);
+  }
+
+  .el-card {
+    box-shadow: 0 26px 70px rgba(0, 0, 0, 0.55);
+  }
+
+  ::-webkit-scrollbar-track {
+    background: color-mix(in srgb, var(--color-background-mute) 92%, rgba(58, 123, 255, 0.12) 8%);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--primary) 45%, rgba(0, 0, 0, 0.45) 55%);
+  }
+}
